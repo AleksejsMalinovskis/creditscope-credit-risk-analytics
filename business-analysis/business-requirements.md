@@ -55,3 +55,50 @@ The project is expected to produce:
 - Machine learning model for credit default prediction.
 - Interactive Power BI dashboards.
 - Final business analysis report with recommendations.
+
+## 2. Business Background
+
+### 2.1 Industry Overview
+
+Consumer lending is an important part of the financial services industry. Banks and other financial institutions provide loans to individuals for various purposes, such as debt consolidation, home improvement, education, and personal expenses.
+
+Lending activities generate income through interest payments and fees. However, they also expose financial institutions to credit risk — the possibility that borrowers will fail to meet their repayment obligations.
+
+Effective credit risk management is therefore essential for maintaining a healthy loan portfolio and supporting sustainable business performance.
+
+### 2.2 Importance of Credit Risk Analysis
+
+Financial institutions need to understand which factors influence the likelihood of loan defaults and how credit risk varies across different borrower segments.
+
+Analysing historical loan data can help identify patterns related to:
+
+- Borrower income and financial situation.
+- Existing debt obligations.
+- Loan amount and interest rate.
+- Loan purpose and repayment term.
+- Historical loan performance.
+- Borrower credit risk classification.
+
+These insights can support better risk monitoring, portfolio management, and lending policy decisions.
+
+### 2.3 Role of Data Analytics
+
+Modern financial institutions collect large amounts of data about borrowers and loan performance. However, raw data alone does not automatically provide useful business insights.
+
+Data analytics helps transform historical information into meaningful indicators, trends, and risk assessments.
+
+Through SQL, Python, statistical analysis, machine learning, and business intelligence tools, financial institutions can:
+
+- Monitor loan portfolio performance.
+- Identify borrower segments with elevated default rates.
+- Understand relationships between borrower characteristics and loan outcomes.
+- Estimate potential credit risk.
+- Support management decisions with measurable evidence.
+
+### 2.4 Business Context of CreditScope
+
+CreditScope simulates an analytical initiative within a financial institution that aims to improve its understanding of consumer lending performance and credit risk.
+
+The project uses historical loan data to explore portfolio characteristics, identify risk patterns, evaluate borrower segments, and develop analytical tools that support business decision-making.
+
+The ultimate purpose is to demonstrate how data analytics can help a financial institution make more informed decisions while maintaining a balanced approach between business growth and credit risk management.
