@@ -102,3 +102,46 @@ CreditScope simulates an analytical initiative within a financial institution th
 The project uses historical loan data to explore portfolio characteristics, identify risk patterns, evaluate borrower segments, and develop analytical tools that support business decision-making.
 
 The ultimate purpose is to demonstrate how data analytics can help a financial institution make more informed decisions while maintaining a balanced approach between business growth and credit risk management.
+
+## 3. Business Problem Statement
+
+### 3.1 Problem Description
+
+The financial institution has access to historical consumer loan data but lacks a unified analytical approach to understanding overall portfolio performance and identifying credit risk patterns.
+
+Although historical loan information contains valuable details about borrowers, loan characteristics, and repayment outcomes, this data needs to be systematically processed and analysed to generate meaningful business insights.
+
+Without a structured analytical approach, it can be difficult to:
+
+- Understand the overall performance of the loan portfolio.
+- Identify borrower segments with higher default rates.
+- Determine which borrower and loan characteristics are associated with loan defaults.
+- Monitor changes in credit risk over time.
+- Support business decisions with consistent and measurable indicators.
+
+### 3.2 Business Impact
+
+Insufficient visibility into credit risk and portfolio performance may lead to:
+
+- Difficulty identifying potentially high-risk borrower segments.
+- Limited understanding of the factors associated with loan defaults.
+- Inefficient portfolio monitoring.
+- Reduced ability to make data-driven lending and risk management decisions.
+- Missed opportunities to improve business performance and risk management practices.
+
+### 3.3 Proposed Analytical Solution
+
+CreditScope aims to address these challenges by developing an integrated analytical solution based on historical consumer loan data.
+
+The solution will combine database management, data analysis, statistical methods, predictive modelling, and business intelligence to provide a structured understanding of loan portfolio performance and credit risk.
+
+The proposed solution will include:
+
+- A structured database for storing and querying historical loan data.
+- SQL-based analysis of loan portfolio performance and credit risk indicators.
+- Python-based data exploration and statistical analysis.
+- Borrower risk segmentation and credit default prediction.
+- Interactive Power BI dashboards for monitoring key business and risk indicators.
+- Business recommendations based on analytical findings.
+
+The project will serve as a decision-support solution rather than an automated loan approval system.
