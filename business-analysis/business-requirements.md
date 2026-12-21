@@ -145,3 +145,289 @@ The proposed solution will include:
 - Business recommendations based on analytical findings.
 
 The project will serve as a decision-support solution rather than an automated loan approval system.
+
+
+## 4. Project Objectives
+
+The primary objective of CreditScope is to develop an end-to-end analytical solution that demonstrates how historical consumer loan data can be used to evaluate business performance, identify credit risk patterns, and support data-driven decision-making.
+
+The project is divided into the following objectives.
+
+### 4.1 Loan Portfolio Performance Analysis
+
+Analyse the historical loan portfolio to understand its size, composition, and performance over time.
+
+Key activities:
+- Measure the total number and value of issued loans.
+- Analyse loan distribution by purpose, term, and borrower characteristics.
+- Examine repayment outcomes and portfolio performance trends.
+- Calculate relevant business performance indicators.
+
+### 4.2 Credit Risk Identification
+
+Identify borrower and loan characteristics associated with a higher likelihood of loan default.
+
+Key activities:
+- Calculate historical default rates.
+- Analyse default rates across different loan grades and borrower segments.
+- Investigate relationships between financial characteristics and loan outcomes.
+- Identify segments with elevated credit risk.
+
+### 4.3 Borrower Risk Segmentation
+
+Group borrowers into meaningful segments based on their financial and loan characteristics.
+
+Key activities:
+- Analyse borrower income, debt-to-income ratio, and credit history indicators where available.
+- Compare repayment outcomes across borrower groups.
+- Identify segments with different levels of historical credit risk.
+
+### 4.4 Predictive Credit Risk Modelling
+
+Develop a machine learning model to estimate the probability of loan default using historical loan data.
+
+Key activities:
+- Prepare relevant features for predictive modelling.
+- Develop a baseline classification model.
+- Compare multiple machine learning algorithms.
+- Evaluate model performance using appropriate classification metrics.
+- Interpret model results and identify important predictive factors.
+
+### 4.5 Business Intelligence and Reporting
+
+Develop interactive Power BI dashboards to communicate the main analytical findings.
+
+Key activities:
+- Create an executive overview of loan portfolio performance.
+- Develop a credit risk analysis dashboard.
+- Visualise important business and risk indicators.
+- Enable users to explore portfolio performance across different segments.
+
+### 4.6 Business Recommendations
+
+Translate analytical findings into practical business recommendations.
+
+Key activities:
+- Highlight borrower segments requiring closer risk monitoring.
+- Identify important indicators for ongoing portfolio monitoring.
+- Recommend potential improvements to risk analysis and business reporting.
+- Explain the limitations of the analysis and predictive model.
+
+## 5. Stakeholders
+
+The CreditScope project considers several stakeholder groups within a financial institution. Each group has different responsibilities and analytical needs.
+
+### 5.1 Senior Management
+
+**Role:** Strategic decision-makers responsible for overall business performance.
+
+**Information Needs:**
+- Overall loan portfolio performance.
+- Key business and credit risk indicators.
+- Portfolio trends and potential risk areas.
+- High-level insights supporting strategic decisions.
+
+### 5.2 Risk Management Team
+
+**Role:** Responsible for monitoring and managing credit risk exposure.
+
+**Information Needs:**
+- Historical loan default rates.
+- Risk distribution across borrower segments.
+- Factors associated with higher credit risk.
+- Predictive model results and risk indicators.
+- Changes in portfolio risk over time.
+
+### 5.3 Credit Analysts
+
+**Role:** Analyse borrower financial information and assess creditworthiness.
+
+**Information Needs:**
+- Borrower financial characteristics.
+- Loan characteristics and repayment outcomes.
+- Relationships between borrower profiles and default risk.
+- Analytical insights supporting credit risk assessment.
+
+### 5.4 Business Analysts
+
+**Role:** Analyse business processes, performance indicators, and opportunities for improvement.
+
+**Information Needs:**
+- Business performance metrics.
+- Loan portfolio composition and trends.
+- Differences in performance across borrower segments.
+- Data-driven recommendations for business improvement.
+
+### 5.5 Data and BI Analysts
+
+**Role:** Develop and maintain analytical datasets, reports, and dashboards.
+
+**Information Needs:**
+- Structured and reliable data.
+- Data quality information.
+- SQL queries and analytical datasets.
+- KPI definitions and calculation logic.
+- Interactive dashboards and reporting requirements.
+
+### 5.6 Project Scope and Assumptions
+
+CreditScope is a portfolio project developed to simulate an analytical solution for a financial institution.
+
+The stakeholder groups described above represent the intended users of the proposed solution. They are hypothetical and are not actual participants in the project.
+
+## 6. Business Requirements
+
+The CreditScope analytical solution should address the following business requirements.
+
+### 6.1 Loan Portfolio Overview
+
+The solution must provide an overview of the historical consumer loan portfolio.
+
+**Requirements:**
+- Display the total number of issued loans.
+- Calculate the total amount of issued loans.
+- Analyse the distribution of loans by purpose, term, and borrower characteristics.
+- Monitor changes in loan issuance over time.
+- Provide an overview of loan repayment outcomes.
+
+### 6.2 Credit Risk Analysis
+
+The solution must enable users to analyse historical credit risk across different borrower and loan segments.
+
+**Requirements:**
+- Calculate the historical loan default rate.
+- Compare default rates across loan grades.
+- Analyse default rates by loan purpose and borrower characteristics.
+- Identify segments with relatively high historical default rates.
+- Examine relationships between financial indicators and loan repayment outcomes.
+
+### 6.3 Borrower Segmentation
+
+The solution must support the identification and comparison of borrower segments.
+
+**Requirements:**
+- Group borrowers using relevant financial and loan characteristics.
+- Compare repayment outcomes across borrower segments.
+- Identify differences in historical default rates between groups.
+- Present segmentation results in an understandable format.
+
+### 6.4 Predictive Credit Risk Analysis
+
+The solution should include predictive analytics to estimate the probability of loan default.
+
+**Requirements:**
+- Use historical loans with known repayment outcomes for model development.
+- Use relevant borrower and loan characteristics as model features.
+- Compare multiple classification algorithms.
+- Evaluate predictive performance using appropriate metrics.
+- Explain the main factors influencing model predictions.
+
+### 6.5 Business Intelligence and Reporting
+
+The solution must present analytical findings through interactive dashboards and reports.
+
+**Requirements:**
+- Provide an executive overview of portfolio performance.
+- Present detailed credit risk indicators.
+- Allow users to explore data across relevant borrower and loan segments.
+- Display key performance indicators using clear visualisations.
+- Ensure that KPI definitions and calculations are documented.
+
+### 6.6 Business Recommendations
+
+The project should translate analytical findings into practical insights.
+
+**Requirements:**
+- Highlight segments with elevated historical credit risk.
+- Identify important indicators for portfolio monitoring.
+- Provide recommendations based on analytical evidence.
+- Document data limitations and analytical assumptions.
+
+## 7. Business Questions
+
+The CreditScope project aims to answer the following business questions using historical consumer loan data.
+
+### 7.1 Loan Portfolio Performance
+
+1. How has the loan portfolio changed over time in terms of loan volume and total issued amount?
+2. Which loan purposes account for the largest share of the portfolio?
+3. How do loan amounts and interest rates vary across borrower segments?
+4. What proportion of loans have been fully repaid, defaulted, or remain unresolved?
+5. Which borrower and loan segments demonstrate better historical repayment performance?
+
+### 7.2 Credit Risk Analysis
+
+1. What is the historical default rate across loans with known outcomes?
+2. How do default rates vary across different loan grades?
+3. Which loan purposes are associated with higher historical default rates?
+4. How do borrower income and debt-to-income ratios relate to loan repayment outcomes?
+5. Which borrower segments demonstrate significantly different default rates?
+6. How does credit risk vary across loan terms and interest rate ranges?
+
+### 7.3 Predictive Credit Risk Analysis
+
+1. How accurately can historical loan characteristics be used to predict loan defaults?
+2. Which machine learning algorithm provides the most suitable predictive performance?
+3. Which borrower and loan characteristics contribute most to model predictions?
+4. How effectively can the model identify loans that eventually default?
+5. What are the limitations of using historical loan data for predicting future defaults?
+
+### 7.4 Management and Business Decision Support
+
+1. Which borrower segments may require closer credit risk monitoring?
+2. Which indicators should management monitor to understand changes in portfolio risk?
+3. How can historical loan performance support improvements in lending policies?
+4. How can predictive analytics complement traditional credit risk assessment?
+5. What business recommendations can be derived from the analysis?
+
+The answers to these questions will be developed through SQL analysis, Python-based exploration, statistical methods, predictive modelling, and Power BI dashboards.
+
+## 8. Key Performance Indicators (KPIs)
+
+The CreditScope project will use a set of business and credit risk indicators to evaluate historical loan portfolio performance.
+
+### 8.1 Loan Portfolio KPIs
+
+| KPI | Definition |
+|---|---|
+| Total Loans | Total number of issued loans. |
+| Total Loan Amount | Sum of the original amounts of all issued loans. |
+| Average Loan Amount | Average original loan amount. |
+| Average Interest Rate | Average interest rate across issued loans. |
+| Average Loan Term | Average contractual loan term. |
+| Portfolio Composition | Distribution of loans by purpose, grade, term, and borrower characteristics. |
+
+### 8.2 Credit Risk KPIs
+
+| KPI | Definition |
+|---|---|
+| Defaulted Loans | Number of loans classified as defaulted under the project's target definition. |
+| Default Rate | Defaulted loans divided by all loans with known final outcomes. |
+| Fully Paid Rate | Fully paid loans divided by all loans with known final outcomes. |
+| Average Debt-to-Income Ratio (DTI) | Average borrower debt-to-income ratio, where available. |
+| Default Rate by Grade | Historical default rate calculated separately for each loan grade. |
+| Default Rate by Purpose | Historical default rate calculated separately for each loan purpose. |
+
+### 8.3 Predictive Modelling KPIs
+
+| KPI | Definition |
+|---|---|
+| Accuracy | Proportion of all predictions classified correctly. |
+| Precision | Proportion of predicted defaults that were actual defaults. |
+| Recall | Proportion of actual defaults correctly identified by the model. |
+| F1-Score | Harmonic mean of precision and recall. |
+| ROC-AUC | Measures the model's ability to distinguish between default and non-default loans across classification thresholds. |
+| PR-AUC | Measures the trade-off between precision and recall, particularly useful when default and non-default classes are imbalanced. |
+
+### 8.4 KPI Calculation Principles
+
+The following principles will guide KPI calculations:
+
+- Default rates will only include loans with known final repayment outcomes.
+- Loans with unresolved statuses will be excluded from historical default rate calculations.
+- The definition of default will be documented before analysis.
+- Loan counts and monetary amounts will be checked for consistency.
+- KPI calculations will use consistent definitions across SQL analysis and Power BI dashboards.
+- Predictive model metrics will be evaluated on data not used during model training.
+
+All KPI definitions are preliminary and may be refined after the dataset has been selected and its available fields and loan statuses have been examined.
