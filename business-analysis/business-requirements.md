@@ -430,4 +430,79 @@ The following principles will guide KPI calculations:
 - KPI calculations will use consistent definitions across SQL analysis and Power BI dashboards.
 - Predictive model metrics will be evaluated on data not used during model training.
 
-All KPI definitions are preliminary and may be refined after the dataset has been selected and its available fields and loan statuses have been examined.
+All KPI definitions are preliminary and may be refined after available fields and loan statuses have been examined.
+
+
+## 9. Project Scope
+
+### 9.1 In Scope
+
+The following activities are included in the CreditScope project:
+
+**Business Analysis**
+- Define the business problem, project objectives, and analytical requirements.
+- Identify relevant stakeholders and business questions.
+- Define key performance indicators (KPIs).
+
+**Data Understanding and Preparation**
+- Identify and evaluate a suitable historical consumer loan dataset.
+- Examine data structure, available variables, and data quality.
+- Clean and prepare data for analysis.
+- Document data limitations and assumptions.
+
+**Database Engineering**
+- Design and implement a relational database using Microsoft SQL Server 2022.
+- Create appropriate database tables and relationships.
+- Import and validate historical loan data.
+- Develop SQL queries for business and credit risk analysis.
+
+**Data Analytics**
+- Perform exploratory data analysis using Python.
+- Analyse loan portfolio characteristics and repayment outcomes.
+- Identify patterns and relationships between borrower characteristics and loan defaults.
+- Conduct borrower and loan risk segmentation.
+
+**Predictive Modelling**
+- Develop machine learning models to estimate the probability of loan default.
+- Compare model performance using appropriate evaluation metrics.
+- Analyse important predictive factors and model limitations.
+
+**Business Intelligence**
+- Develop interactive Power BI dashboards.
+- Present key business and credit risk indicators.
+- Communicate analytical findings through visualisations and reports.
+
+**Final Reporting**
+- Prepare business recommendations based on analytical results.
+- Document the methodology, assumptions, and limitations.
+- Publish project documentation and selected deliverables on GitHub.
+
+### 9.2 Out of Scope
+
+The following activities are excluded from the project:
+
+- Integration with real banking systems or live financial databases.
+- Access to private or confidential customer information.
+- Real-time credit risk monitoring.
+- Automated loan approval or rejection decisions.
+- Production deployment of machine learning models.
+- Development of a complete banking or loan management application.
+- Regulatory certification or formal validation of a production credit risk model.
+
+### 9.3 Project Assumptions
+
+The project is based on the following assumptions:
+
+- Historical loan data will be obtained from a publicly available dataset.
+- The dataset will contain sufficient information to analyse loan characteristics and repayment outcomes.
+- Only loans with known final outcomes will be used when calculating historical default rates and developing the initial default prediction model.
+- The selected dataset may contain limitations that will be documented during the data understanding phase.
+- All analysis will be performed for educational and portfolio demonstration purposes.
+
+### 9.4 Project Limitations
+
+The results of CreditScope will depend on the quality, completeness, and characteristics of the selected historical dataset.
+
+The analysis may not represent the practices or risk characteristics of an actual financial institution.
+
+Predictive model results will demonstrate analytical capabilities but should not be interpreted as a validated production credit risk model or used directly for real lending decisions.
