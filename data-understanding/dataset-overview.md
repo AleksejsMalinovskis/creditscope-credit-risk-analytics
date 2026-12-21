@@ -77,3 +77,29 @@ The dataset represents historical US consumer lending activity from LendingClub.
 The findings and predictive models should not be assumed to generalize directly to other markets, including Finland.
 
 The dataset will be used for educational and portfolio purposes. The predictive model will support analytical decision-making rather than automatically approve or reject loan applications.
+
+## Initial Data Quality Assessment
+
+The initial data quality assessment covered all 2,260,701 records in the LendingClub accepted loans dataset.
+
+### Missing Values
+
+The selected key columns contain very few missing values:
+
+- Most selected columns have only 33–37 missing values.
+- The `dti` column contains 1,744 missing values (0.08%).
+- No selected column has a significant missing-value problem.
+
+### Duplicate Records
+
+The `id` column was checked for duplicate loan identifiers.
+
+- Total records: 2,260,701
+- Unique loan IDs: 2,260,701
+- Duplicate loan IDs: 0
+
+Each loan record has a unique identifier.
+
+### Initial Conclusion
+
+The dataset has a low proportion of missing values in the selected columns and no duplicate loan identifiers. Further data quality checks are required to identify invalid values, outliers, and potential inconsistencies.
