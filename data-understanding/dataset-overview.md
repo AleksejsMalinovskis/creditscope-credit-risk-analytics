@@ -103,3 +103,25 @@ Each loan record has a unique identifier.
 ### Initial Conclusion
 
 The dataset has a low proportion of missing values in the selected columns and no duplicate loan identifiers. Further data quality checks are required to identify invalid values, outliers, and potential inconsistencies.
+
+## DTI Data Quality Investigation
+
+An investigation of unusual DTI values identified 137 special observations:
+
+- DTI = 999: 135 records.
+- DTI = -1: 2 records.
+
+The value 999 appears to be a special or invalid value rather than a realistic DTI percentage. The two negative DTI observations are also considered invalid for the purpose of this analysis.
+
+Additionally, 2,561 records have DTI values above 100. Most of these observations have values other than 999 and should not automatically be treated as invalid.
+
+### Initial Data Treatment Decision
+
+For the analytical dataset:
+
+- DTI values equal to 999 will be treated as missing.
+- Negative DTI values will be treated as missing.
+- Other DTI values above 100 will be retained for further investigation.
+- The original raw dataset will remain unchanged.
+
+These decisions will be reviewed during the data cleaning stage.
