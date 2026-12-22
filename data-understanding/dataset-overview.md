@@ -125,3 +125,22 @@ For the analytical dataset:
 - The original raw dataset will remain unchanged.
 
 These decisions will be reviewed during the data cleaning stage.
+
+## Annual Income Data Quality Investigation
+
+An investigation of annual income identified several unusual observations:
+
+- 1,667 records have an annual income of $0.
+- 583 records have an annual income above $1,000,000.
+- The median annual income is $65,000.
+- The 99th percentile is $270,000.
+- The maximum recorded annual income is $110,000,000.
+
+The highest income observations also include relatively small loan amounts, which raises questions about the reliability of some reported values.
+
+### Initial Data Treatment Decision
+
+- Annual income values equal to $0 will be flagged for further investigation.
+- Annual income values above $1,000,000 will be flagged as potentially unusual.
+- No observations will be removed or modified at this stage.
+- Final treatment decisions will be made during the data cleaning phase.
